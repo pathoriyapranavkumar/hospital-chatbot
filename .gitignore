@@ -15,3 +15,12 @@ __pycache__/
 .DS_Store
 # Old backup
 backup chat
+hospital_backup.db
+
+# Database files
+*.db
+*.sqlite
+*.sqlite3
+
+# Environment files
+.env
